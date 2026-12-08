@@ -23,8 +23,29 @@
 # nums.insert(0,0)
 # print(nums)
 
-nums = [12,13]
-nums.append(14)
-nums.extend([15,16])
-nums.insert(0,11)#inserts the value of 11 in the index value of 0
+# nums = [12,13]
+# nums.append(14)
+# nums.extend([15,16])
+# nums.insert(0,11)#inserts the value of 11 in the index value of 0
+# print(nums)
+
+
+# nums = [12,13]
+# nums.append(14)
+# nums.extend([15,16])
+# nums.insert(0,11)
+# print(nums)
+
+
+# nums = [1,2,3]
+# nums.append(4)
+# nums.extend([5,6])
+# nums.insert(0,0)
+# print(nums)
+
+
+nums = [1,2]
+nums.append(3)
+nums.extend([4,5,6])
+nums.insert(0,0)
 print(nums)

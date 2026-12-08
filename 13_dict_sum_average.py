@@ -29,13 +29,50 @@
 # average = sum(marks.values())/len(marks)
 # print("Total : ",total, "| Average : ",round(average,2))
 
+# marks = {
+#     "Python" : 80,
+#     "AWT" : 90,
+#     "AI" : 100
+# }
+# for subject,score in marks.items():
+#     print(f"{subject} : {score}")
+# total_marks = sum(marks.values())
+# average_marks = sum(marks.values())/len(marks)
+# print("Total : ",total_marks,"| Average : ",round(average_marks,2))
+
+
+# marks ={
+#     "Python" : 80,
+#     "AI" : 100,
+#     "AWT" : 90
+# }
+# for subject,score in marks.items():
+#     print(f"{subject} : {score}")
+# total_marks = sum(marks.values())
+# avg_marks = total_marks/len(marks)
+# print(f"Total Marks: {total_marks} | Average Marks : ",round(avg_marks,2))
+
+
+# marks = {
+#     "Python" : 100,
+#     "AI" : 100,
+#     "AWT" : 90
+# }
+
+# for subject,score in marks.items():
+#     print(f"{subject} : {score}")
+# total_marks = sum(marks.values())
+# avg_marks = total_marks/len(marks)
+# print(f"Total Marks : {total_marks} | Average Marks : ",round(avg_marks,2))
+
 marks = {
-    "Python" : 80,
-    "AWT" : 90,
-    "AI" : 100
+    "Maths" : 35,
+    "Science" : 37,
+    "Hindi" : 30
 }
+
 for subject,score in marks.items():
     print(f"{subject} : {score}")
 total_marks = sum(marks.values())
-average_marks = sum(marks.values())/len(marks)
-print("Total : ",total_marks,"| Average : ",round(average_marks,2))
+avg_marks = total_marks/len(marks)
+print(f"Total Marks : {total_marks} | Average Marks : ",round(avg_marks,2) )
