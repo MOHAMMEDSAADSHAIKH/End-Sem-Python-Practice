@@ -39,12 +39,56 @@
 # except ZeroDivisionError:
 #     print("Error: Division By Zero Is Invalid!")
 
+# try:
+#     num1 = float(input("Enter A Number : "))
+#     num2 = float(input("Enter A Number : "))
+#     result = num1/num2
+#     print("Result: ",result)
+# except ValueError:
+#     print("Error: Please Enter Numeric Values Only!")
+# except ZeroDivisionError:
+#     print("Error: Please Enter Numeric Values Only!")
+
+
+# try:
+#     num1 = float(input("Enter A Number: "))
+#     num2 = float(input("Enter A Number: "))
+#     result = num1 / num2
+#     print("Result: ",result)
+# except ValueError:
+#     print("Please Enter NUmeric Values Only!")
+# except ZeroDivisionError:
+#     print("Divison By Zero Is Invalid!")
+
+# try:
+#     num1 = float(input("Enter Number 1 : "))
+#     num2 = float(input("Enter Number 2 : "))
+#     result = num1 / num2
+#     print("Result: ",result)
+# except ValueError:
+#     print("Please Enter Numeric Values Only!")
+# except ZeroDivisionError:
+#     print("Division By Zero Is Invalid!")
+
+
+
+# try:
+#     num1 = float(input("Enter Numeber 1 : "))
+#     num2 = float(input("Enter Numeber 2 : "))
+#     result = num1 / num2
+#     print("REsult: ",result)
+# except ValueError:
+#     print("Please Enter Numeric Values Only!")
+# except ZeroDivisionError:
+#     print("Division By Zero Is Invalid!")
+
+
 try:
-    num1 = float(input("Enter A Number : "))
-    num2 = float(input("Enter A Number : "))
+    num1 = int(input("Enter Number 1: "))
+    num2 = int(input("Enter Number 2: "))
     result = num1/num2
-    print("Result: ",result)
+    print("Result : ",result)
 except ValueError:
-    print("Error: Please Enter Numeric Values Only!")
+    print("Please Enter Numeric Values Only")
 except ZeroDivisionError:
-    print("Error: Please Enter Numeric Values Only!")
+    print("Division By Zero Is Invalid")

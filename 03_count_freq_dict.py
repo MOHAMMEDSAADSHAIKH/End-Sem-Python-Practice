@@ -76,3 +76,57 @@
 # for char in text:
 #     freq[char] = freq.get(char,0) + 1
 # print("Charachter Frequency : ",freq)
+
+
+# text = input("Enter A String: ")
+# freq = {}
+# for char in text:
+#     freq[char] = freq.get(char,0) + 1
+# print("Charachter Frequency : ",freq)
+
+
+# text = input("Enter A String: ")
+# freq = {}
+# for char in text:
+#     freq[char] = freq.get(char , 0) + 1
+# print("Charachter Frequecy : ",freq)
+
+# text = input("Enter A String: ")
+# freq = {}
+# for char in text:
+#     freq[char] = freq.get(char , 0) + 1
+# print("Charachter Frequqncy ",freq)
+
+# text = input("Enter A String: ")
+# freq = {}
+# for char in text:
+#     freq[char] = freq.get(char,0)+1
+# print("Charachter frequency : ",freq)
+
+# text = input("Enter A String : ")
+# freq = {}
+# for char in text:
+#     freq[char] = freq.get(char,0) + 1
+# print("Charachter Frequency : ",freq)
+
+
+
+# text = input("Enter A String Value : ")
+# freq = {}
+# for char in text:
+#     freq[char] = freq.get(char ,0) + 1
+# print(freq)
+
+
+# text = input("Enter A String Value: ")
+# freq = {}
+# for char in text:
+#     freq[char] = freq.get(char , 0) + 1
+# print("Charchter Frequency : ",freq)
+
+
+text = input("Enter A String: ")
+freq = {}
+for char in text:
+    freq[char] = freq.get(char ,0)  +  1
+print(freq)
